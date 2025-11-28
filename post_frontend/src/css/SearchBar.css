@@ -1,0 +1,72 @@
+/* Container */
+.ais-SearchBox {
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    position: relative;
+  }
+  
+  /* Wrapper */
+  .icons-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  
+  /* Left icon wrapper */
+  .with-icon-before {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    border: 1px solid var(--input-border-color, #ccc);
+    border-radius: 8px;
+    padding: 8px 12px;
+    background: #fff;
+  }
+  
+  /* Icon before input */
+  .with-icon-before svg {
+    width: 18px;
+    height: 18px;
+    color: var(--input-with-icon-color, #333);
+    margin-right: 10px;
+  }
+  
+  /* Input styling */
+  .with-icon-before input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 15px;
+    background: transparent;
+    color: var(--input-text-color, #000);
+  }
+  
+  .with-icon-before input::placeholder {
+    color: var(--input-placeholder-color, #888);
+  }
+  
+  /* Clear button */
+  .icons-search-clear {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  
+  .icons-search-clear button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+  }
+  
+  .icons-search-clear svg {
+    width: 18px;
+    height: 18px;
+    color: var(--clear-icon-color, #777);
+  }
+  
+  .icons-search-clear button:hover svg {
+    color: var(--clear-icon-hover-color, #e63946);
+  }

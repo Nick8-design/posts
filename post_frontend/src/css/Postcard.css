@@ -1,0 +1,22 @@
+.postcard {
+    width: 200px;
+    height: 120px;
+    position: relative;
+    overflow: hidden;
+}
+
+.remove {
+    position: absolute;
+    display: flex;
+    justify-content: end;
+    top: 0;
+    left: 0;
+    right: 0;
+    
+
+}
+
+.title{
+    overflow:hidden ;
+
+}
